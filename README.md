@@ -28,8 +28,7 @@ Graduated: December 2026
 ## Technologies Used
 
 - HTML
-- CSS
-
+- 
 ## Getting Started
 
 To view the portfolio locally:
